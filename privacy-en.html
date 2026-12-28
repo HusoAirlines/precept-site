@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Precept</title>
+<style>
+/* OTOMATİK ÜRETİLDİ: pnpm tokens — elle düzenleme, kaynak design/tokens.json */
+:root {
+  /* Renkler */
+  --color-bg: #0E1013;
+  --color-bg-grid-line: rgba(255,255,255,0.025);
+  --color-bg-grid-size: 26px;
+  --color-nav-bg: #121418;
+  --color-surface: #16191E;
+  --color-surface2: #1E2228;
+  --color-border: #2A2F37;
+  --color-border-subtle: #22262C;
+  --color-border-strong: #3A4049;
+  --color-track: #252A31;
+  --color-text: #ECEEF1;
+  --color-text-soft: #C9CFD6;
+  --color-text-muted: #9AA3AE;
+  --color-text-faint: #7B8490;
+  --color-accent: #E2B868;
+  --color-accent-hover: #F0CD8A;
+  --color-on-accent: #1A1306;
+  --color-profit: #46C98E;
+  --color-loss: #F2776B;
+  --color-warning: #F5A05A;
+  --color-receipt-paper: #F3EEE3;
+  --color-receipt-ink: #1C1A16;
+  --color-receipt-ink-muted: #5E5850;
+  --color-receipt-rule: #B9B1A2;
+  --color-receipt-loss: #B3261E;
+
+  /* Aralıklar */
+  --space-screen-padding-x: 20px;
+  --space-screen-padding-top: 56px;
+  --space-section-gap: 16px;
+  --space-card-gap: 8px;
+  --space-card-padding: 16px;
+  --space-unit: 8px;
+
+  /* Köşe yuvarlaklığı */
+  --radius-chip: 8px;
+  --radius-control: 12px;
+  --radius-input: 14px;
+  --radius-card: 18px;
+  --radius-card-large: 24px;
+  --radius-sheet-top: 28px;
+  --radius-pill: 999px;
+
+  /* Ölçüler */
+  --size-touch-min: 44px;
+  --size-primary-button: 56px;
+  --size-nav-height: 92px;
+  --size-fab: 58px;
+  --size-desktop-sidebar-min: 220px;
+  --size-desktop-content-max: 1180px;
+
+  /* Çerçeveler */
+  --size-mobile-frame-width: 390px;
+  --size-mobile-frame-height: 844px;
+
+  /* Hareket */
+  --ease-out: cubic-bezier(.2,.8,.2,1);
+}
+
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font: 16px/1.6 system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 48px 20px; }
+a { color: var(--color-accent); }
+h2 { font-size: 18px; margin: 28px 0 4px; }
+p { margin: 0; } .muted, footer { color: var(--color-text-muted); } footer { margin-top: 48px; font-size: 14px; }
+</style>
+</head>
+<body><main>
+<h1>Privacy</h1>
+<p class="muted">Last updated: December 28, 2026</p>
+<h2>In short</h2>
+<p>Precept is a trading journal developed by DAG Ventures. It shows no ads, does not track you and does not sell your data. If you do not sign in, your records stay only on your device.</p>
+<h2>What is stored</h2>
+<p>The records you enter (accounts, trades, amounts, notes, tags, mood, playbooks and reviews), your app settings and, if you create an account, your email address. Your password is kept on the server only as an encrypted hash.</p>
+<h2>Where it lives</h2>
+<p>Records are written to your device first. If you create an account and sign in, they are also stored on Supabase infrastructure in the Frankfurt, Germany region so your devices can sync. Each user can access only their own records.</p>
+<h2>What it is used for</h2>
+<p>Only to run the app: to show your records, calculate your statistics and sync your devices. No analytics or advertising services are used, and data is not shared with third parties for marketing.</p>
+<h2>Retention and deletion</h2>
+<p>Your data is kept until you delete it. &quot;Delete account&quot; in settings permanently deletes your account and all of your records on the server and, if you choose, the ones on the device. You can save a full copy of your data at any time from settings.</p>
+<h2>Your rights</h2>
+<p>Under GDPR and KVKK you have the right to access, correct, move and delete your data. You can do all of this inside the app.</p>
+<h2>Not investment advice</h2>
+<p>Precept does not place trades, give signals or offer investment advice. It only keeps and analyzes your own records.</p>
+<footer>© 2026 DAG Ventures · <a href="mailto:info@turkualabs.com">info@turkualabs.com</a></footer>
+</main></body>
+</html>
